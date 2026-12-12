@@ -758,7 +758,7 @@ document.addEventListener("DOMContentLoaded", () => {
     msgLines.push(`-------------------------------------------`);
     msgLines.push(`Hello Mayukha Concierge, please share real loom dispatch video and confirm availability.`);
 
-    const url = `https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${encodeURIComponent(msgLines.join("\n"))}`;
+    const url = "#";
     window.open(url, "_blank");
   };
 
@@ -802,7 +802,7 @@ document.addEventListener("DOMContentLoaded", () => {
       `Thank you!`
     ].join("\n");
 
-    const whatsappUrl = `https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${encodeURIComponent(fullMessage)}`;
+    const whatsappUrl = "#";
     window.open(whatsappUrl, "_blank");
     showToast("Opening WhatsApp Concierge with your finalized order summary...", "success");
   });
