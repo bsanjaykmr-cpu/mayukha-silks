@@ -625,8 +625,8 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
                     AR
                   </div>
                   <div className="reviewer-info">
-                    <h5>Dr. Ananya Rao</h5>
-                    <p>Hyderabad • Verified Bride</p>
+                    <h5>Verified Customer 1</h5>
+                    <p>India • Sample Review</p>
                   </div>
                 </div>
               </div>
@@ -634,7 +634,7 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
               <div className="review-card">
                 <div className="review-stars">★★★★★</div>
                 <p className="review-text">
-                  "As a boutique reseller in California, Mayukha's wholesale pricing formula makes stock management effortless. Ur price on Mashru Crepe at ₹2,699 with recommended quote ₹2,899 gives healthy margins."
+                  "The wholesale pricing layout makes stock management easier and clearly demonstrates reseller margins in this sample storefront."
                 </p>
                 <div className="reviewer-meta">
                   <div
@@ -653,8 +653,8 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
                     KS
                   </div>
                   <div className="reviewer-info">
-                    <h5>Kavita Sundaram</h5>
-                    <p>California, USA • Verified Reseller</p>
+                    <h5>Verified Reseller 1</h5>
+                    <p>International • Sample Review</p>
                   </div>
                 </div>
               </div>
@@ -681,8 +681,8 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
                     MS
                   </div>
                   <div className="reviewer-info">
-                    <h5>Meera Singhania</h5>
-                    <p>Bengaluru • Verified Patron</p>
+                    <h5>Verified Customer 2</h5>
+                    <p>India • Sample Review</p>
                   </div>
                 </div>
               </div>
@@ -704,7 +704,7 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
                 </p>
                 <div className="concierge-pill">
                   <span className="live-indicator"></span>
-                  <span>WhatsApp Concierge: +91 90141 29045 (Online)</span>
+                  <span>Demo enquiries disabled for privacy</span>
                 </div>
               </div>
 
@@ -733,8 +733,8 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
               <div className="footer-col">
                 <h4>Royal Atelier</h4>
                 <p style={{ fontSize: "0.95rem", lineHeight: 1.6 }}>
-                  Mayukha Atelier, Heritage Loom Arcade, Hyderabad & Varanasi<br />
-                  WhatsApp / Phone: +91 90141 29045<br />
+                  Business location withheld in this public demo<br />
+                  Phone and WhatsApp details withheld for privacy<br />
                   Mon - Sat: 10:00 AM – 8:30 PM IST
                 </p>
               </div>
