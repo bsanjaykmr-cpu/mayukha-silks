@@ -26,11 +26,11 @@ export interface ProductItem {
 export const BRAND_CONFIG = {
   brandName: "Mayukha Silks & Couture",
   tagline: "Royal Heritage Looms & Handcrafted Silks",
-  whatsappNumber: "919014129045",
+  whatsappNumber: "",
   currency: "₹",
   defaultDealerPin: "2026",
   freeShippingThreshold: 5000,
-  supportEmail: "concierge@mayukhasilks.com",
+  supportEmail: "",
   establishedYear: "1994",
   loomLocations: "Kanchipuram • Varanasi • Paithan • Pochampally • Jamnagar"
 };
